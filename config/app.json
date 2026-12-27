@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Netflix premium generate",
+  "packageName": "com.netflix.premium",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "video",
+    "notification",
+    "vibrate"
+  ]
 }
